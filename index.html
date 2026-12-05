@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حكايات مطاعم — حكايات من واقع المطبخ</title>
+<meta name="description" content="قناة حكايات مطاعم: حكاية كرتونية يومية من صالة المطعم، وأدوات تشغيل عربية جاهزة من خبير مطاعم: جرد، تكلفة أطباق، هندسة قائمة، HACCP، مناوبات، وربحية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--brown:#8B5E34;--cream:#F5E9DA;--red:#C0392B;--dark:#3B2A20}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Cairo',sans-serif;color:var(--dark);background:#fff;line-height:1.8}
+.wrap{max-width:960px;margin:auto;padding:0 16px}
+header{background:var(--cream);border-bottom:4px solid var(--brown);padding:18px 0}
+header .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header img{height:64px;width:64px;border-radius:50%;background:#fff}
+header h1{font-size:1.5rem;font-weight:900}
+nav{margin-right:auto}
+nav a{color:var(--brown);text-decoration:none;font-weight:700;margin:0 8px}
+.hero{text-align:center;padding:48px 16px;background:var(--cream)}
+.hero h2{font-size:2rem;font-weight:900;color:var(--brown)}
+.hero p{max-width:640px;margin:12px auto 24px;font-size:1.1rem}
+.btn{display:inline-block;background:var(--red);color:#fff;padding:12px 28px;border-radius:8px;text-decoration:none;font-weight:900;font-size:1.1rem}
+.btn.alt{background:var(--brown);margin-right:8px}
+section{padding:40px 0}
+h2.sec{font-size:1.6rem;font-weight:900;color:var(--brown);text-align:center;margin-bottom:24px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{border:2px solid var(--cream);border-radius:12px;overflow:hidden;background:#fff}
+.card img{width:100%;display:block}
+.card .body{padding:16px}
+.card h3{color:var(--red);font-weight:900;margin-bottom:8px}
+.price{font-size:1.3rem;font-weight:900;color:var(--brown)}
+.old{text-decoration:line-through;color:#999;font-size:.95rem;font-weight:400}
+.faq details{border:1px solid var(--cream);border-radius:8px;margin-bottom:10px;padding:12px 16px;background:#fff}
+.faq summary{font-weight:900;cursor:pointer;color:var(--dark)}
+.about{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.about img{width:120px;border-radius:12px}
+footer{background:var(--dark);color:var(--cream);text-align:center;padding:24px 16px}
+footer a{color:#fff}
+@media(max-width:600px){.hero h2{font-size:1.5rem}nav{margin:0}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>حكايات مطاعم</h1>
+<nav><a href="#products">المنتجات</a><a href="#faq">أسئلة شائعة</a><a href="#about">مين إحنا</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<h2>حكاية يومية من صالة المطعم… وأدوات تشغيل من نفس الخبرة</h2>
+<p>قناة كرتونية عربية بتحكي مواقف حقيقية من شغل المطاعم، ومن نفس الخبرة بنعمل قوالب وأدلة جاهزة تساعدك تدير مطعمك أحسن: جرد، تكلفة أطباق، هندسة قائمة، فحص سلامة غذاء، مناوبات، وربحية.</p>
+<a class="btn" href="#products">شوف المنتجات</a>
+<a class="btn alt" href="https://www.youtube.com/@hakayat_restaurant">القناة على يوتيوب</a>
+</div></div>
+
+<section id="products"><div class="wrap">
+<h2 class="sec">المنتجات</h2>
+<div class="cards">
+<div class="card">
+<img src="assets/pack-cover.png" alt="حزمة قوالب تشغيل المطعم">
+<div class="body">
+<h3>حزمة قوالب تشغيل المطعم</h3>
+<p>6 قوالب عربية جاهزة (Excel وGoogle Sheets): جرد المخزون مع تنبيه إعادة الطلب، تكلفة الأطباق والتسعير، هندسة القائمة بتصنيف تلقائي، فحص HACCP يومي، جدول المناوبات، والمصروفات والربحية.</p>
+<p class="price">59 ريال/درهم <span class="old">عرض الإطلاق 39</span></p>
+<a class="btn" href="#">اطلبها (تجريبي)</a>
+</div></div>
+<div class="card">
+<img src="assets/ebook-cover.png" alt="كتاب مواقف من واقع المطبخ">
+<div class="body">
+<h3>مواقف من واقع المطبخ (مجاني)</h3>
+<p>8 مواقف حقيقية من حلقات القناة والتصرف المهني الصحيح في كل موقف — دليل عملي لكل ويتر وكاشير ومشرف وصاحب مطعم.</p>
+<p class="price">مجاني</p>
+<a class="btn" href="#">حمّله (تجريبي)</a>
+</div></div>
+</div>
+</div></section>
+
+<section class="faq" id="faq"><div class="wrap">
+<h2 class="sec">أسئلة شائعة</h2>
+<details><summary>القوالب بتشتغل على إيه؟</summary><p>ملف Excel واحد يشتغل على Microsoft Excel وGoogle Sheets (من الموبايل أو الكمبيوتر)، بدون ماكرو وبدون برامج إضافية.</p></details>
+<details><summary>أنا معنديش خبرة بالجداول، هعرف أستخدمها؟</summary><p>أيوه. كل ورقة فيها تعليمات داخلية وبيانات تجريبية توضح طريقة الاستخدام، وانت تبدل البيانات ببياناتك بس.</p></details>
+<details><summary>إزاي أستلم المنتج بعد الشراء؟</summary><p>تحميل مباشر بعد الدفع من منصة البيع، والكتاب المجاني يوصلك فورًا.</p></details>
+<details><summary>فيه استرداد؟</summary><p>لو الملف فيه مشكلة تقنية من جانبنا بنصلحها أو نرجعلك فلوسك خلال 7 أيام (مسودة سياسة — تُراجع قبل الإطلاق).</p></details>
+</div></section>
+
+<section id="about"><div class="wrap">
+<h2 class="sec">مين إحنا</h2>
+<div class="about">
+<p>«حكايات مطاعم» قناة يوتيوب وصفحة فيسبوك بتحكي مواقف يومية من صالة المطعم بأسلوب كرتوني خفيف. صاحب القناة خبرته أكتر من 6 سنين في تشغيل المطاعم في الإمارات — كاشير، موردين، تسعير، ومناوبات — ومعتمد HACCP Level 2. كل أداة بنعملها طالعة من شغل حقيقي، مش نظري.</p>
+</div>
+</div></section>
+
+<footer>
+<p>حكايات مطاعم — حكايات من واقع المطبخ</p>
+<p><a href="https://www.youtube.com/@hakayat_restaurant">يوتيوب</a> | <a href="https://www.facebook.com/">فيسبوك</a> | <a href="policies.html">السياسات (مسودة)</a></p>
+<p style="font-size:.85rem">نسخة تجريبية للاختبار — لم تُنشر للعامة بعد.</p>
+</footer>
+</body>
+</html>
